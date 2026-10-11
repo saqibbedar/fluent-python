@@ -31,10 +31,19 @@ The repository is organized modularly by concept and domain:
 ### Setup
 
 1. Clone the repository:
-   ```bash
-   git clone https://github.com/saqibbedar/fluent-python.git
-   cd fluent-python
-   ```
+
+   - **Using GitHub**:
+
+      ```bash
+      git clone https://gitlab.com/bedarlabs/python/fluent-python.git
+      cd fluent-python
+      ```
+
+   - **Or, using GitLab**:
+      ```bash
+      git clone https://github.com/saqibbedar/fluent-python.git
+      cd fluent-python
+      ```
 
 2. Open the project in your editor of choice (e.g., VS Code, PyCharm, or JupyterLab).
 
@@ -50,7 +59,7 @@ To run linting, formatting, and auto-fixes across all modified and untracked fil
 just code_quality
 ```
 
-Logs are generated in `.logs/ruff.txt`. Code quality checks run automatically on every pull request via GitHub Actions.
+Logs are generated in `.logs/ruff.txt`. Code quality checks run automatically on every merge request via GitLab CI/CD.
 
 ---
 
@@ -58,10 +67,10 @@ Logs are generated in `.logs/ruff.txt`. Code quality checks run automatically on
 
 Contributions are welcome. Before submitting any changes, please review:
 
-- [CONTRIBUTING.md](./CONTRIBUTING.md) for branch workflow, file naming conventions, and PR requirements.
+- [CONTRIBUTING.md](./CONTRIBUTING.md) for branch workflow, file naming conventions, and MR requirements.
 - [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) for community standards.
 
-Direct pushes to `main` are restricted; all contributions must be submitted through pull requests.
+Direct pushes to `main` are restricted; all contributions must be submitted through merge requests.
 
 ---
 
