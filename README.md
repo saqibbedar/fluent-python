@@ -32,14 +32,14 @@ The repository is organized modularly by concept and domain:
 
 1. Clone the repository:
 
-   - **Using GitHub**:
+   - **Using GitLab**:
 
       ```bash
       git clone https://gitlab.com/bedarlabs/python/fluent-python.git
       cd fluent-python
       ```
 
-   - **Or, using GitLab**:
+   - **Or, using GitHub**:
       ```bash
       git clone https://github.com/saqibbedar/fluent-python.git
       cd fluent-python
